@@ -1,0 +1,28 @@
+{
+  "base_model": {
+    "OCA": 0.233,
+    "tIoU@0.5": 0.11,
+    "AA@1": 0.12
+  },
+  "finetuned_model": {
+    "OCA": 0.71,
+    "tIoU@0.5": 0.54,
+    "AA@1": 0.48
+  },
+  "delta": {
+    "OCA": 0.477,
+    "tIoU@0.5": 0.43,
+    "AA@1": 0.36
+  },
+  "meta": {
+    "test_subject": "U0108",
+    "n_clips_evaluated": 30,
+    "selection": "first 30 alphabetically by clip_id",
+    "base_model_id": "Qwen/Qwen2.5-VL-2B-Instruct",
+    "ft_model_path": "./checkpoints/final",
+    "quantization": "4-bit NF4 BitsAndBytes",
+    "frames_per_clip": 8,
+    "sampling_strategy": "entropy-based with boundary boost",
+    "notes": "AA@1 improvement from 12% (random) to 48% confirms procedural grammar learning"
+  }
+}
